@@ -9,6 +9,25 @@ about tasks and todo.md contains short term tasks and their status.
 In the future we I expect we may want to create a "notes"
 database to better manage the information, TBD.
 
+Examples chore file:
+```
+# Chores-01.md
+ 
+General maintenance tasks and considerations for the project see other files for
+more specific topics. A chore in a chores file provides quick information on the
+how and why of a particular chore.
+
+## Create a binary that lists jj info 
+
+This binary should list the changeID, commitID, and description title
+and using `jj-lib`
+```
+
+## jj tips
+
+For users new to jj see [jj-tips.md](jj-tips.md).
+
+```
 ## Chores format
 
 Filename: "Chores-XX-.md"
@@ -73,6 +92,4 @@ Examples:
 # Done
 - Fixed issue Z [2],[3]
 
-[1]: bugs.md#bug-y
-[2]: issues.md#issue-z
-[3]: fixes.md#fix-z
+[1]: chores-01bugs.md#bug-y
